@@ -37,4 +37,4 @@ The city is generated using a 2D grid data structure that defines roads and buil
 
 ## Project Demo
 
-[Click here to run the demo](https://emmanuel12457.github.io/computer_Graphics/Three.js/Project/)
+[Click here to run the demo](https://emmanuel12457.github.io/computer_Graphics/Three.js/Project/project6.html)
