@@ -13,3 +13,13 @@ node_modules/
 /main
 
 /main
+
+*.nsys-rep
+*.sqlite
+build/
+node_modules/
+Resources/
+/main
+/rayTracing/raytracing_in_one_weekend/main
+/rayTracing/raytracing_in_one_weekend/raytracer
+/rayTracing/raytracingInCUDA/Basics/add
